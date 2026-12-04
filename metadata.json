@@ -1,0 +1,6 @@
+{
+  "name": "Tank Warriors 3D",
+  "description": "A realistic 3D open-world tank combat and driving adventure game featuring multi-mode missions, customizable armored vehicles, dynamic terrain physics, and a bilingual English/Arabic tactical interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
